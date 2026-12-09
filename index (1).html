@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>د. عمر طارق الهيتي | عيادة الغدد الصماء والجراحة العامة</title>
+<meta name="claude:search" content="صفحة تعريفية لعيادة طبيب في اختصاص الغدد الصماء والجراحة العامة. تعرض التخصصات وساعات الدوام وأزرار الاتصال والواتساب والموقع على الخرائط. بتصميم داكن أزرق يشبه بطاقة العمل الرقمية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a1628;--bg2:#0f1f3d;--card:#122040;--card2:#162850;--accent:#1e90ff;--accent2:#00c6ff;--gold:#f5c842;--text:#e8f0fe;--muted:#8fa8cc;--border:rgba(30,144,255,0.18);--radius:18px;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:'Tajawal',sans-serif;min-height:100vh;padding-bottom:40px}
+.header{background:linear-gradient(160deg,#0a1628 0%,#0d2144 60%,#0a3060 100%);padding:48px 20px 36px;text-align:center;border-bottom:1px solid var(--border);position:relative;overflow:hidden}
+.header::before{content:'';position:absolute;width:320px;height:320px;background:radial-gradient(circle,rgba(30,144,255,0.12) 0%,transparent 70%);top:-60px;left:50%;transform:translateX(-50%);pointer-events:none}
+.avatar{width:90px;height:90px;background:linear-gradient(135deg,var(--accent),var(--accent2));border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:38px;margin:0 auto 16px;box-shadow:0 0 32px rgba(30,144,255,0.35)}
+.doctor-name{font-size:26px;font-weight:800;color:#fff;margin-bottom:6px}
+.badge{display:inline-flex;align-items:center;gap:6px;background:rgba(245,200,66,0.12);border:1px solid rgba(245,200,66,0.3);color:var(--gold);font-size:13px;font-weight:500;padding:5px 14px;border-radius:20px;margin:10px 0 6px}
+.specialty{color:var(--muted);font-size:14px;margin-top:4px}
+.container{max-width:480px;margin:0 auto;padding:0 16px}
+.section-title{font-size:13px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:1px;margin:28px 0 14px;display:flex;align-items:center;gap:8px}
+.section-title::after{content:'';flex:1;height:1px;background:var(--border)}
+.spec-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.spec-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 12px;text-align:center}
+.spec-icon{font-size:26px;margin-bottom:6px}
+.spec-label{font-size:12px;color:var(--muted);line-height:1.4}
+.hours-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px;display:flex;align-items:center;gap:14px}
+.hours-icon{font-size:32px;flex-shrink:0}
+.hours-time{font-size:22px;font-weight:800;color:var(--accent2);direction:ltr;text-align:right}
+.hours-note{font-size:12px;color:var(--muted);margin-top:2px}
+.contact-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px;border-radius:14px;font-family:'Tajawal',sans-serif;font-size:15px;font-weight:700;text-decoration:none;cursor:pointer;border:none;transition:opacity .15s,transform .1s}
+.btn:active{transform:scale(.97);opacity:.9}
+.btn-call{background:linear-gradient(135deg,#1a73e8,#0d5cb6);color:#fff}
+.btn-wa{background:linear-gradient(135deg,#25d366,#128c3e);color:#fff}
+.btn-map{background:var(--card);border:1px solid var(--border);color:var(--text);font-size:14px}
+.address-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px 18px;font-size:14px;color:var(--muted);line-height:1.7}
+.booking-card{background:var(--card2);border:1px solid rgba(30,144,255,0.25);border-radius:var(--radius);padding:22px 18px}
+.booking-heading{font-size:18px;font-weight:800;color:#fff;margin-bottom:4px}
+.booking-sub{font-size:12px;color:var(--muted);margin-bottom:18px}
+.form-group{margin-bottom:14px}
+.form-label{font-size:12px;font-weight:600;color:var(--muted);margin-bottom:6px;display:block}
+.form-control{width:100%;background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:10px;color:var(--text);font-family:'Tajawal',sans-serif;font-size:15px;padding:11px 14px;outline:none;transition:border-color .2s;appearance:none;-webkit-appearance:none}
+.form-control:focus{border-color:var(--accent)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+/* ── Day picker ── */
+.day-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:14px}
+.day-btn{background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:10px;color:var(--muted);font-family:'Tajawal',sans-serif;font-size:13px;font-weight:600;padding:10px 4px;cursor:pointer;text-align:center;transition:all .15s}
+.day-btn:hover{border-color:var(--accent);color:var(--text)}
+.day-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+/* ── Hour picker ── */
+.hour-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px}
+.hour-btn{background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:12px;color:var(--text);font-family:'Tajawal',sans-serif;font-size:13px;font-weight:700;padding:12px 4px 8px;cursor:pointer;text-align:center;transition:all .15s;position:relative;direction:ltr}
+.hour-btn:hover:not(.full){border-color:var(--accent)}
+.hour-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.hour-btn.full{background:rgba(255,60,60,0.07);border-color:rgba(255,60,60,0.25);color:rgba(255,100,100,0.45);cursor:not-allowed}
+.hour-slots-bar{display:flex;gap:2px;justify-content:center;margin-top:5px}
+.slot-dot{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,0.15)}
+.slot-dot.taken{background:rgba(255,80,80,0.6)}
+.slot-dot.free{background:rgba(30,200,80,0.7)}
+.hour-btn.active .slot-dot.free{background:rgba(255,255,255,0.8)}
+.hour-btn.active .slot-dot.taken{background:rgba(255,80,80,0.5)}
+/* ── Sub-slot picker ── */
+.sub-panel{background:rgba(0,0,0,0.25);border:1px solid var(--border);border-radius:14px;padding:14px;margin-bottom:14px;display:none}
+.sub-panel.show{display:block}
+.sub-panel-title{font-size:12px;color:var(--accent);font-weight:700;margin-bottom:10px}
+.sub-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.sub-btn{background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:10px;color:var(--text);font-family:'Tajawal',sans-serif;font-size:12px;font-weight:600;padding:10px 4px;cursor:pointer;text-align:center;transition:all .15s;direction:ltr;position:relative}
+.sub-btn:hover:not(.booked){border-color:var(--accent)}
+.sub-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.sub-btn.booked{background:rgba(255,60,60,0.08);border-color:rgba(255,60,60,0.3);color:rgba(255,100,100,0.4);cursor:not-allowed;text-decoration:line-through}
+.sub-num{display:block;font-size:9px;color:var(--muted);margin-top:2px}
+.sub-btn.booked .sub-num{color:rgba(255,100,100,0.5)}
+.sub-btn.active .sub-num{color:rgba(255,255,255,0.7)}
+/* ── Misc ── */
+.btn-submit{width:100%;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:15px;border-radius:14px;font-family:'Tajawal',sans-serif;font-size:16px;font-weight:800;border:none;cursor:pointer;margin-top:6px;transition:opacity .15s,transform .1s}
+.btn-submit:active{transform:scale(.98)}
+.btn-submit:disabled{opacity:.5;cursor:not-allowed}
+.toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%) translateY(20px);background:#1a3a1a;border:1px solid #25d366;color:#25d366;padding:14px 24px;border-radius:14px;font-size:14px;font-weight:700;z-index:999;opacity:0;transition:all .3s;text-align:center;min-width:240px;max-width:90vw;white-space:pre-line}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.error-msg{font-size:12px;color:#ff6b6b;margin-top:4px;display:none}
+.error-msg.show{display:block}
+.phone-info{font-size:11px;color:var(--muted);margin-top:4px;line-height:1.4}
+.board-tag{background:rgba(245,200,66,0.08);border:1px solid rgba(245,200,66,0.2);border-radius:10px;padding:12px 14px;display:flex;align-items:center;gap:10px;font-size:13px;color:#c9a800;margin-top:10px}
+.loading-lbl{font-size:11px;color:var(--muted);margin-right:6px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="avatar">👨‍⚕️</div>
+  <div class="doctor-name">د. عمر طارق الهيتي</div>
+  <div class="badge">🏅 استشاري — بورد عربي وعراقي</div>
+  <div class="specialty">اختصاصي غدد صماء والجراحة العامة</div>
+</div>
+
+<div class="container">
+
+  <div class="section-title">مجالات التخصص</div>
+  <div class="spec-grid">
+    <div class="spec-card"><div class="spec-icon">🔬</div><div class="spec-label">جراحة الأورام</div></div>
+    <div class="spec-card"><div class="spec-icon">🫁</div><div class="spec-label">جراحة الجهاز الهضمي</div></div>
+    <div class="spec-card"><div class="spec-icon">🦋</div><div class="spec-label">أمراض الغدد الصماء والغدة الدرقية</div></div>
+    <div class="spec-card"><div class="spec-icon">🫀</div><div class="spec-label">جراحة الكبد والقنوات الصفراوية</div></div>
+  </div>
+  <div class="board-tag">🏅 حاصل على البورد العربي والبورد العراقي في الجراحة العامة</div>
+
+  <div class="section-title">مواعيد الدوام</div>
+  <div class="hours-card">
+    <div class="hours-icon">🕐</div>
+    <div>
+      <div class="hours-time">4:00 – 8:00 مساءً</div>
+      <div class="hours-note">يومياً ما عدا الجمعة &nbsp;·&nbsp; الحجز المسبق مطلوب</div>
+    </div>
+  </div>
+
+  <div class="section-title">للحجز والاستفسار</div>
+  <div class="contact-btns">
+    <a href="tel:+9647711209520" class="btn btn-call">📞 اتصال</a>
+    <a href="https://wa.me/9647711209520?text=أريد%20حجز%20موعد%20مع%20دكتور%20عمر%20الهيتي" class="btn btn-wa">💬 واتساب</a>
+  </div>
+
+  <div class="section-title">العنوان</div>
+  <div class="address-card">📍 بغداد – العامرية – شارع العمل الشعبي<br>فوق مرطبات فرولة – المجمع العراقي التخصصي</div>
+  <div class="contact-btns" style="margin-top:10px">
+    <a href="https://waze.com/ul/hsvzmrvfyr" class="btn btn-map">🧭 Waze</a>
+    <a href="https://maps.app.goo.gl/NRd4K8cKkwWQcs9T7" class="btn btn-map">🗺️ خريطة</a>
+  </div>
+
+  <div class="section-title">حجز موعد</div>
+  <div class="booking-card">
+    <div class="booking-heading">📅 حجز موعد إلكتروني</div>
+    <div class="booking-sub">اختر اليوم ثم الساعة، وسترى المواعيد المتاحة بداخلها</div>
+
+    <!-- STEP 1: Day -->
+    <div class="form-label">① اليوم</div>
+    <div class="day-grid" id="dayGrid"></div>
+    <div class="error-msg" id="dayErr">الرجاء اختيار اليوم</div>
+
+    <!-- STEP 2: Hour -->
+    <div class="form-label" id="hourLabel" style="display:none">
+      ② الساعة
+      <span class="loading-lbl" id="loadingLbl"></span>
+    </div>
+    <div class="hour-grid" id="hourGrid" style="display:none"></div>
+    <div class="error-msg" id="hourErr">الرجاء اختيار الساعة</div>
+
+    <!-- STEP 3: Sub-slot inside the hour -->
+    <div class="sub-panel" id="subPanel">
+      <div class="sub-panel-title" id="subPanelTitle">المواعيد داخل الساعة المختارة</div>
+      <div class="sub-grid" id="subGrid"></div>
+    </div>
+    <div class="error-msg" id="slotErr">الرجاء اختيار موعد متاح</div>
+
+    <!-- Patient info -->
+    <div class="form-row">
+      <div class="form-group">
+        <label class="form-label" for="nameInput">الاسم الكامل</label>
+        <input type="text" id="nameInput" class="form-control" placeholder="محمد أحمد">
+        <div class="error-msg" id="nameErr">الرجاء إدخال الاسم</div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="ageInput">العمر (سنة)</label>
+        <input type="text" id="ageInput" class="form-control" placeholder="35" maxlength="3" inputmode="numeric" autocomplete="off" dir="ltr" style="text-align:right">
+        <div class="error-msg" id="ageErr">أدخل عمراً صحيحاً</div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="phoneInput">رقم هاتف المريض</label>
+      <input type="tel" id="phoneInput" autocomplete="tel" class="form-control" placeholder="07xxxxxxxxx" inputmode="tel" dir="ltr">
+      <div class="phone-info">سيتم إرسال تفاصيل الموعد إلى هذا الرقم عبر واتساب</div>
+      <div class="error-msg" id="phoneErr">أدخل رقم هاتف عراقي صحيح</div>
+    </div>
+
+    <button class="btn-submit" id="submitBtn" onclick="bookAppointment()">احجز موعدك الآن ←</button>
+  </div>
+
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getFirestore, doc, onSnapshot, runTransaction } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAHB_GTNW3R8erlaEeR9qa6j-RQzQTJ-gA",
+  authDomain: "alheti-clinic.firebaseapp.com",
+  projectId: "alheti-clinic",
+  storageBucket: "alheti-clinic.firebasestorage.app",
+  messagingSenderId: "873066992331",
+  appId: "1:873066992331:web:b9b696d15911f76b3ec14e"
+};
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+const HOURS = ['4م','5م','6م','7م'];
+const HOUR_KEYS = ['h16','h17','h18','h19'];
+const HOUR_BASE = [16,17,18,19];
+const SLOTS_PER_HOUR = 6;
+const DAYS_AR = ['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+const DOCTOR_PHONE = '9647711209520';
+
+let selectedDateKey = null, selectedDayLabel = null, selectedHourIdx = null, selectedSlotNum = null;
+let bookedData = {};
+let unsub = null;
+const $ = id => document.getElementById(id);
+// Convert Arabic-Indic / Persian digits to Latin so the fields accept any keyboard
+const toLatin = v => String(v).replace(/[٠-٩]/g, d => d.charCodeAt(0) - 1632).replace(/[۰-۹]/g, d => d.charCodeAt(0) - 1776);
+['ageInput','phoneInput'].forEach(id => $(id).addEventListener('input', e => {
+  let v = toLatin(e.target.value);
+  if(id === 'ageInput') v = v.replace(/\D/g, '');
+  if(v !== e.target.value) e.target.value = v;
+}));
+
+// ── Days ──
+(function buildDays(){
+  const grid = $('dayGrid'); const today = new Date();
+  let count = 0, offset = 0;
+  while(count < 6){
+    const d = new Date(today); d.setDate(today.getDate() + offset);
+    if(d.getDay() !== 5){
+      const btn = document.createElement('button');
+      btn.className = 'day-btn';
+      const name = DAYS_AR[d.getDay()];
+      const dd = String(d.getDate()).padStart(2,'0');
+      const mm = String(d.getMonth()+1).padStart(2,'0');
+      btn.innerHTML = `<span style="font-size:11px;display:block">${name}</span><span style="font-size:14px;font-weight:800">${dd}/${mm}</span>`;
+      btn.dataset.key = `${d.getFullYear()}-${mm}-${dd}`;
+      btn.dataset.label = `${name} ${dd}/${mm}`;
+      btn.onclick = () => onDayClick(btn);
+      grid.appendChild(btn); count++;
+    }
+    offset++;
+  }
+})();
+
+function onDayClick(btn){
+  document.querySelectorAll('.day-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  selectedDateKey = btn.dataset.key; selectedDayLabel = btn.dataset.label;
+  selectedHourIdx = null; selectedSlotNum = null;
+  ['dayErr','hourErr','slotErr'].forEach(i => $(i).classList.remove('show'));
+  $('subPanel').classList.remove('show');
+  $('hourLabel').style.display = ''; $('hourGrid').style.display = '';
+  $('loadingLbl').textContent = '(جارٍ التحميل...)';
+  bookedData = {};
+  if(unsub) unsub();
+  // live updates: any booking by others shows instantly
+  unsub = onSnapshot(doc(db, 'bookings', selectedDateKey), snap => {
+    bookedData = snap.exists() ? snap.data() : {};
+    $('loadingLbl').textContent = '';
+    renderHours();
+    if(selectedHourIdx !== null){
+      const taken = bookedData[HOUR_KEYS[selectedHourIdx]] || [];
+      if(taken.includes(selectedSlotNum)) selectedSlotNum = null;
+      renderSubSlots();
+    }
+  }, () => {
+    $('loadingLbl').textContent = '(تعذّر الاتصال بقاعدة البيانات)';
+    renderHours();
+  });
+}
+
+function renderHours(){
+  const grid = $('hourGrid'); grid.innerHTML = '';
+  HOURS.forEach((label, i) => {
+    const arr = bookedData[HOUR_KEYS[i]] || [];
+    const isFull = arr.length >= SLOTS_PER_HOUR;
+    const btn = document.createElement('button');
+    btn.className = 'hour-btn' + (isFull ? ' full' : '') + (selectedHourIdx === i ? ' active' : '');
+    let dots = '';
+    for(let s = 1; s <= SLOTS_PER_HOUR; s++)
+      dots += `<span class="slot-dot ${arr.includes(s) ? 'taken' : 'free'}"></span>`;
+    btn.innerHTML = `${label}<div class="hour-slots-bar">${dots}</div>`;
+    if(!isFull) btn.onclick = () => onHourClick(i);
+    grid.appendChild(btn);
+  });
+}
+
+function onHourClick(idx){
+  selectedHourIdx = idx; selectedSlotNum = null;
+  $('hourErr').classList.remove('show'); $('slotErr').classList.remove('show');
+  renderHours(); renderSubSlots();
+  $('subPanel').classList.add('show');
+  $('subPanel').scrollIntoView({behavior:'smooth', block:'nearest'});
+}
+
+function renderSubSlots(){
+  const taken = bookedData[HOUR_KEYS[selectedHourIdx]] || [];
+  $('subPanelTitle').textContent = `المواعيد داخل الساعة ${HOURS[selectedHourIdx]} — اختر رقم تسلسلك`;
+  const grid = $('subGrid'); grid.innerHTML = '';
+  for(let s = 1; s <= SLOTS_PER_HOUR; s++){
+    const isBooked = taken.includes(s);
+    const btn = document.createElement('button');
+    btn.className = 'sub-btn' + (isBooked ? ' booked' : '') + (selectedSlotNum === s && !isBooked ? ' active' : '');
+    const mins = (s-1)*10;
+    const h = HOUR_BASE[selectedHourIdx];
+    const h12 = h > 12 ? h-12 : h;
+    const t = `${h12}:${String(mins).padStart(2,'0')}م`;
+    btn.innerHTML = `مريض ${s}<span class="sub-num">${isBooked ? 'محجوز' : '~'+t}</span>`;
+    if(!isBooked) btn.onclick = () => {
+      selectedSlotNum = s; $('slotErr').classList.remove('show'); renderSubSlots();
+    };
+    grid.appendChild(btn);
+  }
+}
+
+function validate(){
+  let ok = true;
+  if(!selectedDateKey){ $('dayErr').classList.add('show'); ok = false; }
+  if(selectedHourIdx === null){ $('hourErr').classList.add('show'); ok = false; }
+  if(!selectedSlotNum){ $('slotErr').classList.add('show'); ok = false; }
+  if(!$('nameInput').value.trim()){ $('nameErr').classList.add('show'); ok = false; } else $('nameErr').classList.remove('show');
+  const age = parseInt($('ageInput').value);
+  if(!age || age < 1 || age > 120){ $('ageErr').classList.add('show'); ok = false; } else $('ageErr').classList.remove('show');
+  const phone = $('phoneInput').value.trim().replace(/\s+/g,'');
+  if(!/^(07[3-9]\d{8}|9647[3-9]\d{8}|\+9647[3-9]\d{8})$/.test(phone)){ $('phoneErr').classList.add('show'); ok = false; } else $('phoneErr').classList.remove('show');
+  return ok;
+}
+
+function normalizePhone(raw){
+  let p = raw.replace(/\s+/g,'').replace(/^\+/,'').replace(/^00/,'');
+  if(p.startsWith('07')) p = '964' + p.slice(1);
+  return p;
+}
+function openWA(phone, msg){
+  window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`, '_blank');
+}
+function showToast(text, err){
+  const t = $('toast'); t.textContent = text;
+  t.style.background = err ? '#3a1a1a' : ''; t.style.borderColor = err ? '#ff6b6b' : ''; t.style.color = err ? '#ff6b6b' : '';
+  t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 5000);
+}
+
+window.bookAppointment = async function(){
+  if(!validate()) return;
+  const btn = $('submitBtn'); btn.disabled = true; btn.textContent = 'جارٍ الحجز...';
+  const name = $('nameInput').value.trim();
+  const age = parseInt($('ageInput').value);
+  const rawPhone = $('phoneInput').value.trim();
+  const hKey = HOUR_KEYS[selectedHourIdx];
+  const slot = selectedSlotNum;
+  const ref = doc(db, 'bookings', selectedDateKey);
+
+  try{
+    // Transaction: guarantees two patients can never take the same slot
+    await runTransaction(db, async tx => {
+      const snap = await tx.get(ref);
+      const data = snap.exists() ? snap.data() : {};
+      const arr = Array.isArray(data[hKey]) ? data[hKey] : [];
+      if(arr.includes(slot)) throw new Error('TAKEN');
+      tx.set(ref, { ...data, [hKey]: [...arr, slot] });
+    });
+  }catch(e){
+    btn.disabled = false; btn.textContent = 'احجز موعدك الآن ←';
+    if(e.message === 'TAKEN'){
+      selectedSlotNum = null; renderSubSlots();
+      showToast('⚠️ عذراً، هذا الموعد حُجز للتو\nالرجاء اختيار موعد آخر', true);
+    } else {
+      showToast('❌ تعذّر إتمام الحجز، تحقق من الاتصال وحاول مجدداً', true);
+    }
+    return;
+  }
+
+  const timeLabel = `${HOURS[selectedHourIdx]} (مريض رقم ${slot})`;
+  const msg = `🏥 *حجز موعد جديد*\n━━━━━━━━━━━━━━━━━\n👤 الاسم: ${name}\n🎂 العمر: ${age} سنة\n📱 الهاتف: ${rawPhone}\n📅 اليوم: ${selectedDayLabel}\n🕐 الوقت: ${timeLabel}\n━━━━━━━━━━━━━━━━━\nعيادة د. عمر طارق الهيتي\nبغداد – العامرية`;
+
+  openWA(DOCTOR_PHONE, msg);
+  setTimeout(() => openWA(normalizePhone(rawPhone), msg), 1200);
+
+  showToast(`✅ تم حجز موعدك\n${selectedDayLabel} — ${timeLabel}\nتم إرسال التفاصيل عبر واتساب`);
+  $('nameInput').value = ''; $('ageInput').value = ''; $('phoneInput').value = '';
+  selectedSlotNum = null; renderSubSlots();
+  btn.disabled = false; btn.textContent = 'احجز موعدك الآن ←';
+};
+</script>
+</body>
+</html>
